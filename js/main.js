@@ -759,7 +759,9 @@
         },
         education: [
           { level: 'College', school: 'Your University Name', course: 'Bachelor of Science in Entertainment and Multimedia Computing', years: '2023 - Present', details: 'Focus on game development, multimedia design, animation, and web technologies.' },
-          { level: 'Senior High School', school: 'Your Senior High School', course: 'Strand / Track', years: '2021 - 2023', details: 'Graduated with honors. Active in school clubs and creative events.' }
+          { level: 'Senior High School', school: 'Your Senior High School', course: 'Strand / Track', years: '2021 - 2023', details: 'Graduated with honors. Active in school clubs and creative events.' },
+          { level: 'Junior High School', school: 'Your Junior High School', course: 'Secondary Education', years: '2017 - 2021', details: 'Built early interest in computers and digital art.' },
+          { level: 'Elementary', school: 'Your Elementary School', course: 'Primary Education', years: '2011 - 2017', details: 'Foundation of learning and values.' }
         ],
         skills: [], projects: [], achievements: [], experiences: []
       });
