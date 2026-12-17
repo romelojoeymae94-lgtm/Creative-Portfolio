@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Digital Portfolio</title>
+  <meta name="description" content="Personal digital portfolio: about me, skills, projects, achievements and experiences.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261217-project-view">
+  <link rel="stylesheet" href="css/ambient.css?v=20261214-pink-lava-v1">
+  <link rel="stylesheet" href="css/cursor.css?v=20261216-shared-cursor-v1">
+</head>
+<body class="ambient-page">
+<div class="page-preloader" id="pagePreloader" aria-label="Loading portfolio">
+  <div class="preloader-logo">JM</div>
+  <span class="preloader-line"></span>
+</div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="ambient-background" aria-hidden="true">
+  <span class="aurora aurora-one"></span><span class="aurora aurora-two"></span><span class="aurora aurora-three"></span>
+  <span class="ambient-grid"></span><span class="ambient-grain"></span>
+  <svg class="ambient-lava-filters" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="pinkLavaGoo" x="-35%" y="-35%" width="170%" height="170%">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="13" result="soft-blobs"/>
+        <feColorMatrix in="soft-blobs" mode="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 8 -3"/>
+      </filter>
+    </defs>
+  </svg>
+  <div class="pink-lava">
+    <span class="pink-lava-blob lava-one"></span>
+    <span class="pink-lava-blob lava-two"></span>
+    <span class="pink-lava-blob lava-three"></span>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">JM</span><span id="brandName">Joey Mae Romelo</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <div class="nav-links" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Services</a>
+      <a href="#experience">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a class="login-button" href="admin/login.php"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3m7-9h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-8"/></svg><span>Login</span></a>
+      <button class="theme" id="theme" aria-label="Toggle theme and open color settings" title="Theme settings">◐</button>
+      <a class="resume-button" id="resumeLink" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l3 3v17H6V2Z"/><path d="M15 2v4h4M9 12h6M9 16h6"/></svg><span>Resume</span></a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="eyebrow">Digital Portfolio</p>
+      <h1 id="heroName">Hello, I'm…</h1>
+      <p class="hero-title" id="heroTitle"></p>
+      <p class="hero-tag" id="heroTag"></p>
+      <div class="hero-cta">
+        <a class="btn" href="#projects"><span>View my work</span><span class="btn-icon" aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#contact"><span>Get in touch</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3Z"/><path d="m3 7 9 7 9-7"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-art" id="heroPhoto" aria-hidden="true">
+      <span class="hero-orbit orbit-one"></span>
+      <span class="hero-orbit orbit-two"></span>
+      <span class="hero-blob blob-one"></span>
+      <span class="hero-blob blob-two"></span>
+      <span class="hero-diamond"></span>
+      <span class="hero-dot dot-one"></span>
+      <span class="hero-dot dot-two"></span>
+      <span class="hero-dot dot-three"></span>
+      <span class="hero-sparkle one" aria-hidden="true"></span>
+      <span class="hero-sparkle two" aria-hidden="true"></span>
+      <span class="hero-sparkle three" aria-hidden="true"></span>
+      <svg class="hero-illustration" viewBox="0 0 520 520" role="img" aria-label="Pink laptop illustration">
+        <defs>
+          <linearGradient id="heroPink" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffb6c1"/>
+            <stop offset="1" stop-color="#ff8fa3"/>
+          </linearGradient>
+          <linearGradient id="heroLilac" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffe6eb"/>
+            <stop offset="1" stop-color="#ffd4de"/>
+          </linearGradient>
+          <linearGradient id="heroScreen" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#4c315f"/>
+            <stop offset="1" stop-color="#2a2a2a"/>
+          </linearGradient>
+          <filter id="heroShadow" x="-30%" y="-30%" width="160%" height="180%">
+            <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#8f5e72" flood-opacity=".18"/>
+          </filter>
+        </defs>
+        <path d="M77 286C78 167 160 92 280 84c106-7 196 54 216 158 17 91-23 158-115 193-76 29-168 25-233-21-55-39-71-79-71-128Z" fill="url(#heroPink)" opacity=".22"/>
+        <g filter="url(#heroShadow)" transform="rotate(-7 282 286)">
+          <rect x="150" y="140" width="292" height="208" rx="25" fill="#fff"/>
+          <rect x="165" y="155" width="262" height="178" rx="18" fill="url(#heroScreen)"/>
+          <circle cx="183" cy="172" r="4" fill="#ffb6c1"/>
+          <circle cx="195" cy="172" r="4" fill="#ffe6eb"/>
+          <circle cx="207" cy="172" r="4" fill="#fff"/>
+          <path d="M234 265l-34-35 34-35" fill="none" stroke="#ffb6c1" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M344 195l34 35-34 35" fill="none" stroke="#ffb6c1" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M303 188l-31 88" fill="none" stroke="#ffe6eb" stroke-width="15" stroke-linecap="round"/>
+          <path d="M115 344h360l-41 49H154Z" fill="#ffb6c1"/>
+          <path d="M154 393h280l-24 18H178Z" fill="#fff"/>
+          <path d="M245 351h98l-12 25h-74Z" fill="#ffe6eb"/>
+          <rect x="238" y="408" width="112" height="10" rx="5" fill="#ff8fa3" opacity=".45"/>
+        </g>
+        <g filter="url(#heroShadow)" transform="rotate(8 94 214)">
+          <rect x="57" y="154" width="92" height="72" rx="16" fill="#fff"/>
+          <rect x="68" y="167" width="70" height="46" rx="10" fill="#ffe6eb"/>
+          <circle cx="78" cy="177" r="4" fill="#ffb6c1"/>
+          <path d="M83 204l18-23 16 23Z" fill="#ff8fa3"/>
+          <circle cx="115" cy="184" r="8" fill="#ffb6c1"/>
+        </g>
+        <g filter="url(#heroShadow)" transform="rotate(-8 438 154)">
+          <rect x="397" y="112" width="82" height="82" rx="20" fill="url(#heroPink)"/>
+          <path d="M424 146c0-9 7-16 16-16 9 0 16 7 16 16v11l-16 8-16-8Z" fill="#fff"/>
+          <path d="M425 147l15 8 15-8" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <g filter="url(#heroShadow)" transform="rotate(8 93 352)">
+          <path d="M55 337l55-24-15 58-12-20-16 20-10-9 16-20Z" fill="#ffb6c1" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g filter="url(#heroShadow)" transform="rotate(-10 443 373)">
+          <path d="M404 359h55l12 12v45h-67Z" fill="#ffb6c1"/>
+          <path d="M404 359l12-12h43l12 12Z" fill="#ff8fa3"/>
+          <path d="M430 351v-14h21l10 14Z" fill="#ffb6c1"/>
+        </g>
+        <g fill="url(#heroLilac)" filter="url(#heroShadow)" transform="rotate(10 461 438)">
+          <circle cx="461" cy="438" r="25"/>
+          <rect x="451" y="405" width="20" height="66" rx="10"/>
+          <rect x="428" y="428" width="66" height="20" rx="10"/>
+          <rect x="437" y="413" width="20" height="66" rx="10" transform="rotate(45 447 446)"/>
+          <rect x="437" y="413" width="20" height="66" rx="10" transform="rotate(-45 447 446)"/>
+        </g>
+        <g fill="#ffb6c1" opacity=".9">
+          <circle cx="65" cy="121" r="13"/>
+          <circle cx="46" cy="440" r="9"/>
+          <circle cx="485" cy="91" r="7"/>
+        </g>
+        <g fill="#ff8fa3" opacity=".82">
+          <path d="M81 70l7 16 16 7-16 7-7 16-7-16-16-7 16-7Z"/>
+          <path d="M469 218l6 13 13 6-13 6-6 13-6-13-13-6 13-6Z"/>
+          <path d="M313 472l7 16 16 7-16 7-7 16-7-16-16-7 16-7Z"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <div class="about-layout">
+      <div class="about-photo-column">
+        <div class="about-photo-ring">
+          <div class="about-photo" id="aboutPhoto"></div>
+        </div>
+        <div class="about-photo-glow"></div>
+        <svg class="about-bow" viewBox="0 0 90 70" aria-hidden="true">
+          <path d="M45 33C31 7 10 9 8 25c-2 17 21 19 37 8Z" fill="#ff8fa3"/>
+          <path d="M45 33C59 7 80 9 82 25c2 17-21 19-37 8Z" fill="#ffb6c1"/>
+          <path d="M45 30c-8 5-10 20-3 29 7-8 9-21 3-29Z" fill="#ff8fa3"/>
+          <path d="M42 34c-13 4-22 13-24 24 14-2 25-10 27-24Z" fill="#ffb6c1"/>
+          <path d="M48 34c13 4 22 13 24 24-14-2-25-10-27-24Z" fill="#ff8fa3"/>
+        </svg>
+        <span class="about-heart" aria-hidden="true">♥</span>
+        <span class="about-star one" aria-hidden="true">✦</span>
+        <span class="about-star two" aria-hidden="true">✦</span>
+      </div>
+      <div class="about-content">
+        <h2 id="aboutHeading"><span>01</span> About Me</h2>
+        <div class="about-info-pills">
+          <span class="about-info-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-5 9 5-9 5Z"/><path d="M7 12v5c3 2 7 2 10 0v-5"/></svg><span id="aboutDegree">BSEMC Student</span></span>
+          <span class="about-info-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2"/></svg><span id="aboutLocation">Philippines</span></span>
+        </div>
+        <div class="about-tabs" role="tablist" aria-label="About me information">
+          <button type="button" class="active" role="tab" aria-selected="true" data-about-tab="story"><span>▮▮</span> My story</button>
+          <button type="button" role="tab" aria-selected="false" data-about-tab="work"><span>▣</span> What I do</button>
+          <button type="button" role="tab" aria-selected="false" data-about-tab="facts"><span>▤</span> Quick facts</button>
+        </div>
+        <div class="about-tab-panel" id="aboutTabPanel" role="tabpanel"></div>
+        <div class="about-actions">
+          <a class="about-primary" id="aboutResumeLink" href="#" download aria-label="Download resume"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 20h14"/></svg></a>
+          <a class="about-secondary" href="#contact">● Work with me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="reveal">
+    <h2><span>02</span> Education</h2>
+    <div class="education-grid">
+      <ol class="timeline" id="education-list"></ol>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2><span>03</span> Skills &amp; talents</h2>
+    <div class="creative-tools" aria-label="Creative software tools">
+      <article class="creative-tool blender">
+        <span class="tool-icon" aria-hidden="true"><span>B</span></span>
+        <div><strong>Blender</strong><small>3D design &amp; animation</small></div>
+      </article>
+      <article class="creative-tool photoshop">
+        <span class="tool-icon" aria-hidden="true"><span>Ps</span></span>
+        <div><strong>Photoshop</strong><small>Image editing</small></div>
+      </article>
+      <article class="creative-tool canva">
+        <span class="tool-icon" aria-hidden="true"><span>C</span></span>
+        <div><strong>Canva</strong><small>Graphic design</small></div>
+      </article>
+      <article class="creative-tool lightroom">
+        <span class="tool-icon" aria-hidden="true"><span>Lr</span></span>
+        <div><strong>Lightroom</strong><small>Photo editing</small></div>
+      </article>
+    </div>
+    <div class="skill-groups" id="skills-list"></div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2><span>04</span> Projects &amp; activities</h2>
+    <div class="project-filters" id="projectFilters" aria-label="Filter projects"></div>
+    <div class="cards" id="projects-list"></div>
+    <nav class="project-pagination" id="projectPagination" aria-label="Project pages"></nav>
+  </section>
+
+  <section id="achievements" class="reveal">
+    <div class="services-heading">
+      <span class="section-kicker">— Services —</span>
+      <h2 id="servicesHeading">How I can help</h2>
+      <p id="servicesSubtitle">Ways we can work together on your next idea.</p>
+    </div>
+    <div class="services-grid" id="ach-list"></div>
+  </section>
+
+  <section id="experience" class="reveal">
+    <div class="reviews-heading">
+      <span class="section-kicker">— Reviews —</span>
+      <h2>What clients say</h2>
+    </div>
+    <div class="reviews-summary" id="reviews-summary"></div>
+    <div class="reviews-carousel">
+      <button class="review-nav" id="reviewPrev" type="button" aria-label="Previous review">←</button>
+      <div class="review-stage" id="exp-list"></div>
+      <button class="review-nav" id="reviewNext" type="button" aria-label="Next review">→</button>
+    </div>
+    <div class="review-dots" id="reviewDots" aria-label="Review navigation"></div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2><span>06</span> Contact me</h2>
+    <div class="contact-grid">
+      <div>
+        <p class="bio">Have a question, an idea, or an opportunity? Send me a message and I will get back to you.</p>
+        <ul class="facts" id="contact-info"></ul>
+        <div class="socials" id="socials"></div>
+      </div>
+      <form id="contactForm" novalidate>
+        <label class="floating-field"><input name="name" placeholder=" " required maxlength="100"><span>Name</span></label>
+        <label class="floating-field"><input name="email" type="email" placeholder=" " required maxlength="120"><span>Email</span></label>
+        <label class="floating-field"><input name="subject" placeholder=" " maxlength="160"><span>Subject</span></label>
+        <label class="floating-field"><textarea name="message" rows="5" placeholder=" " required maxlength="5000"></textarea><span>Message</span></label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="portfolio-share" id="portfolioShare" aria-label="Share portfolio">
+    <button type="button" data-platform="facebook" data-share-url="" aria-label="Share portfolio on Facebook" title="Share on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v5h4v-5h3l1-4h-4V9c0-.6.4-1 1-1Z"/></svg></button>
+    <button type="button" data-platform="instagram" data-share-url="" aria-label="Share portfolio on Instagram" title="Share on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></button>
+    <button type="button" data-platform="behance" data-share-url="" aria-label="Share portfolio on Behance" title="Share on Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h6.5c3 0 4.5 1.4 4.5 3.6 0 1.5-.8 2.5-2 3 1.7.5 2.7 1.7 2.7 3.6 0 2.8-2.1 4.3-5.2 4.3H3V5Zm3 2.8v3h3c1.2 0 1.8-.5 1.8-1.5S10.2 7.8 9 7.8H6Zm0 5.8v3.1h3.2c1.4 0 2.1-.6 2.1-1.6 0-1-.7-1.5-2.1-1.5H6Zm9.5-5h5.8M16.5 11.5c.6-.9 1.5-1.4 2.7-1.4 2.2 0 3.8 1.6 3.8 4.2v.7h-7.2c.2 1.4 1.2 2.2 2.8 2.2 1 0 1.8-.3 2.5-.9l1 1.7c-1 .8-2.3 1.2-3.8 1.2-3.1 0-5.2-2-5.2-5 0-1.4.5-2.7 1.4-3.7Zm.1 2.1h4.2c-.1-1.1-.8-1.8-2-1.8-1.1 0-1.9.7-2.2 1.8Z"/></svg></button>
+    <button type="button" data-platform="pinterest" data-share-url="" aria-label="Share portfolio on Pinterest" title="Share on Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.7 19.3c0-.8 0-1.8.2-2.7l1.3-5.5c-.2-.5-.3-1.1-.3-1.7 0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.7 0 1-.6 2.5-.9 3.8-.3 1.1.6 2 1.7 2 2.1 0 3.7-2.2 3.7-5.3 0-2.8-2-4.7-4.8-4.7-3.3 0-5.2 2.5-5.2 5.1 0 1 .4 2 .8 2.6.1.1.1.2.1.4l-.3 1.2c-.1.4-.4.5-.8.3-1.5-.7-2.4-2.8-2.4-4.5 0-3.7 2.7-7 7.7-7 4 0 7.1 2.9 7.1 6.7 0 4-2.5 7.2-6 7.2-1.2 0-2.3-.6-2.7-1.3l-.7 2.7c-.3 1.1-.9 2.2-1.4 3A10 10 0 1 0 12 2Z"/></svg></button>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><button aria-label="Close">×</button><img alt=""><video controls hidden></video></div>
+
+<script src="js/main.js?v=20261217-project-view"></script>
+<script src="js/cursor.js?v=20261216-shared-cursor-v1"></script>
+</body>
+</html>
