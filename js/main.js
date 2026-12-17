@@ -752,18 +752,35 @@
           title: 'BS Entertainment and Multimedia Computing Student',
           tagline: 'Creative. Curious. Always building something new.',
           bio: 'I am a student of Entertainment and Multimedia Computing who enjoys combining technology and creativity through design, development, and multimedia projects.',
-          email: 'youremail@example.com',
-          phone: '+63 900 000 0000',
+          email: 'romelojoeymae94@gmail.com',
+          phone: '09543193973',
           location: 'Philippines',
-          birthday: 'January 1, 2004'
+          birthday: 'October 16, 2005'
         },
         education: [
-          { level: 'College', school: 'Your University Name', course: 'Bachelor of Science in Entertainment and Multimedia Computing', years: '2023 - Present', details: 'Focus on game development, multimedia design, animation, and web technologies.' },
-          { level: 'Senior High School', school: 'Your Senior High School', course: 'Strand / Track', years: '2021 - 2023', details: 'Graduated with honors. Active in school clubs and creative events.' },
-          { level: 'Junior High School', school: 'Your Junior High School', course: 'Secondary Education', years: '2017 - 2021', details: 'Built early interest in computers and digital art.' },
-          { level: 'Elementary', school: 'Your Elementary School', course: 'Primary Education', years: '2011 - 2017', details: 'Foundation of learning and values.' }
+          { level: 'College', school: 'State University of Northern Negros', course: 'Bachelor of Science in Entertainment and Multimedia Computing', years: '2023 - Present', details: 'Focus on game development, multimedia design, animation, and web technologies.' },
+          { level: 'Senior High School', school: 'Sagay City Senior High School', course: 'General Academic Strand', years: '2021 - 2023', details: 'Graduated with honors.' },
+          { level: 'Junior High School', school: 'Sagay National High School', course: 'Secondary Education', years: '2017 - 2021', details: 'Graduated with honors.' },
+          { level: 'Elementary', school: 'Raynor D. Mesa Elementary School', course: 'Primary Education', years: '2011 - 2017', details: 'Foundation of learning and values.' }
         ],
-        skills: [], projects: [], achievements: [], experiences: []
+        skills: [
+          { category: 'Technology', name: 'Microsoft Office', level: 90 },
+          { category: 'Creativity', name: 'Graphic Design', level: 80 },
+          { category: 'Creativity', name: 'Video Editing', level: 40 },
+          { category: 'Creativity', name: '2D / 3D Animation', level: 65 },
+          { category: 'Communication', name: 'Public Speaking', level: 70 },
+          { category: 'Communication', name: 'Teamwork & Collaboration', level: 90 },
+          { category: 'Personal', name: 'Time Management', level: 80 },
+          { category: 'Personal', name: 'Problem Solving', level: 85 }
+        ],
+        projects: [],
+        achievements: [
+          { title: 'Graphic Design', description: 'Creating visually compelling designs including logos, posters, brochures, social media graphics, branding materials, and promotional campaigns.', icon: 'design', image: '' },
+          { title: 'Portfolio & Information Systems', description: 'Creating custom management information systems, portfolio websites, dashboards, and enterprise applications.', icon: 'system', image: '' },
+          { title: 'UI/UX Design', description: 'Designing intuitive and beautiful user interfaces with focus on user experience.', icon: 'uiux', image: '' },
+          { title: 'Web Development', description: 'Building responsive and modern web applications using the latest technologies.', icon: 'web', image: '' }
+        ],
+        experiences: []
       });
     });
 })();
